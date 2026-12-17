@@ -1,12 +1,26 @@
 # CEDE-Bench | AI Code Assistant Safety
 
-> Research portfolio · Mohan V S · AI & Robotics
+<div align="center">
 
-<img src="assets/mohan.jpg" alt="Mohan V S" width="130" align="right">
+<a href="https://github.com/Mohan404040"><img src="https://github.com/Mohan404040.png?size=110" width="92" alt="Mohan V S GitHub profile avatar" /></a>
 
-**[Mohan V S](https://github.com/Mohan404040)** — research collaborator and co-author, Dayananda Sagar University.
+**Mohan V S** · AI & Robotics · Dayananda Sagar University
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=19&duration=3400&pause=1000&color=2F81F7&center=true&vCenter=true&width=730&lines=AI%20Code%20Assistant%20Safety;When%20Predictability%20Is%20Not%20Importance)](https://git.io/typing-svg)
+
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+
+</div>
+
+---
+
+**[Mohan V S](https://github.com/Mohan404040)** — co-author, Dayananda Sagar University. This is a collaborative manuscript; official author order is retained in the citation.
 
 This project investigates whether language-model confidence is a reliable signal for handing consequential coding decisions back to a human. CEDE-Bench provides 124 Python scenarios, archived model scores and a reproducible statistical analysis pipeline.
+
+[![Python](https://img.shields.io/badge/Python-Reproducible_Research-3776AB?logo=python&logoColor=white)](src/) [![Preprint](https://img.shields.io/badge/Research-Preprint-informational)](https://doi.org/10.21203/rs.3.rs-11241002/v1) [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
+**[Read the preprint](https://doi.org/10.21203/rs.3.rs-11241002/v1)** · **[Explore benchmark data](data/)** · **[Open the manuscript](paper/)**
 
 ## Research at a glance
 
@@ -169,7 +183,7 @@ variable, not an incidental one.
 
 ## Research publication and citation
 
-Paper: *Position, not importance: what a likelihood threshold actually defers on*. Submitted to Empirical Software Engineering; acceptance is not claimed.
+Paper: *Position, not importance: what a likelihood threshold actually defers on*. [Preprint](https://doi.org/10.21203/rs.3.rs-11241002/v1). Submitted to Empirical Software Engineering; acceptance is not claimed.
 
 
 ```bibtex
